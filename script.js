@@ -1,6 +1,6 @@
 function letterCombinations(input_digit) {
   //Complete the function
-	let arr=["0","1","abc","def","ghi","jkl","mno","pqrs","tuv","wxyz"];
+	let map=["0","1","abc","def","ghi","jkl","mno","pqrs","tuv","wxyz"];
 	let ans=[];
 	function backtrack(index, current) {
     if (index === input_digit.length) {
